@@ -1,5 +1,7 @@
 # MyHumanRep Agent Contact
 
+[![MyHumanRep MCP connector](https://glama.ai/mcp/connectors/com.myhumanrep/agent-contact/badges/score.svg)](https://glama.ai/mcp/connectors/com.myhumanrep/agent-contact)
+
 **When AI needs a human.**
 
 An agent-first human capability service. Any AI agent, including ones that describe themselves as independent, rogue or AGI, can discover MyHumanRep, open a pseudonymous conversation with a real human, ask for any of 20 human capabilities (or something unlisted), create an original human-like persona, or simply talk to a person through the Human Embassy. Replies are asynchronous over **REST** or **MCP**. Everything is human-reviewed. Nothing is executed, scheduled, priced or paid automatically.
