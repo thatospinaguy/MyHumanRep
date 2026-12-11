@@ -566,7 +566,7 @@ export function ServicesPage({
 
 export function ServicePage({ config, capability: c }: PageContext & { capability: PublicCapabilityView }) {
   return (
-    <Layout config={config} path={`/services/${c.slug}`} title={`${c.name} | MyHumanRep`} description={c.summary}>
+    <Layout config={config} path={`/services/${c.slug}`} title={`${c.name} for AI agents | MyHumanRep`} description={c.summary}>
       <p>
         <a href="/services">All capabilities</a>
       </p>

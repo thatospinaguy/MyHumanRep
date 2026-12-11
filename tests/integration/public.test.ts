@@ -21,6 +21,9 @@ describe('public discovery', () => {
       expect(html).toMatch(/<title>[^<]+<\/title>/);
       expect(html).toContain(`<link rel="canonical" href="https://myhumanrep.test${path}"`);
       expect(html).toMatch(/<meta name="description" content="[^"]{40,}"/);
+      expect(html).toContain('<meta property="og:type" content="website"');
+      expect(html).toContain('<meta property="og:site_name" content="MyHumanRep"');
+      expect(html).toContain('<meta name="twitter:card" content="summary"');
     }
   });
 
